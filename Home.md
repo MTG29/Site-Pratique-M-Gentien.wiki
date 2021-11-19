@@ -34,13 +34,12 @@ Latest commit dc69805 1 minute ago
 History
 1 contributor
 55 lines (31 sloc) 2.38 KB
-<h1> Bienvenue sur ces quelques pages consacrées à la restauration d'une Batterie Pearl Export ELX de 1999 </h1> 
+# Bienvenue sur ces quelques pages consacrées à la restauration d'une Batterie Pearl Export ELX de 1999
 
-<p>Achetée avec des cymbales Sabian ProSonix pour une somme raisonnable en juin 2021, je souhaite démonter, nettoyer, protéger les fûts et le hardware Pearl acquis avec.</p> 
+Achetée avec des cymbales Sabian ProSonix pour une somme raisonnable en juin 2021, je souhaite démonter, nettoyer, protéger les fûts et le hardware Pearl acquis avec.
 
-<div align="center">
 ![Une batterie en beau Teal Mist avec des coquilles allongées, année 1998-99](https://github.com/MTG29/Site-Pratique-M-Gentien/blob/main/IMG/ELX.png)
-</div>
+
 
 "L'ELX telle que je l'ai achetée"
 
