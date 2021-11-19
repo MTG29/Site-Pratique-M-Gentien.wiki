@@ -39,7 +39,7 @@ History
 <p>Achetée avec des cymbales Sabian ProSonix pour une somme raisonnable en juin 2021, je souhaite démonter, nettoyer, protéger les fûts et le hardware Pearl acquis avec.</p> 
 
 <div align="center">
-![ELX.png](https://bitbucket.org/repo/MdoMq7M/images/1383855188-ELX.png)
+![Une batterie en beau Teal Mist avec des coquilles allongées, année 1998-99](https://github.com/MTG29/Site-Pratique-M-Gentien/blob/main/IMG/ELX.png)
 </div>
 
 "L'ELX telle que je l'ai achetée"
